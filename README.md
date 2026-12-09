@@ -48,4 +48,4 @@ The model has about **31 million parameters** and takes 256×256 RGB images as i
 
 *The loss is negative because it is defined as the negative Dice coefficient, so lower is better.*
 
-created 1-7-2026
+created 6-7-2026
